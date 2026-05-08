@@ -1,0 +1,5 @@
+/* Clean App.css to prevent conflicts with Tailwind */
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
